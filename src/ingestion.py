@@ -14,6 +14,7 @@ COLUMNS = {"Complaint ID": "id", "Consumer complaint narrative": "text",
 
 def clean(frame: pd.DataFrame) -> pd.DataFrame:
     """Keep unique labeled narratives with valid dates and complaint IDs."""
+    frame = frame.rename(columns=lambda key: key.replace("_", " "))
     rows = frame[list(COLUMNS)].rename(columns=COLUMNS).dropna().copy()
     for col in rows:
         rows[col] = rows[col].astype(str).str.strip()
@@ -31,6 +32,10 @@ def ingest(path: Path) -> int:
         if not products:
             products = rows["product"].value_counts().head(CFG["categories"]).index
         rows = rows[rows["product"].isin(products)]
+        if not db.execute("SELECT 1 FROM tickets LIMIT 1").fetchone():
+            rows = pd.concat([group.sample(min(len(group), CFG["per_class_cap"]),
+                                          random_state=CFG["seed"])
+                              for _, group in rows.groupby("product")])
         db.executemany("INSERT OR IGNORE INTO tickets VALUES (?,?,?,?)",
                        rows.itertuples(index=False, name=None))
         return db.total_changes
@@ -42,7 +47,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     raw = args.csv or ROOT / CFG["raw"]
     if not raw.exists() and args.csv is None:
-        with urlopen(CFG["source"], timeout=180) as response:
+        with urlopen(CFG["archive"], timeout=180) as response:
             payload = response.read()
         temp = raw.with_suffix(".part")
         temp.write_bytes(payload)
@@ -50,3 +55,4 @@ if __name__ == "__main__":
         temp.replace(raw)
     print("SHA256", hashlib.sha256(raw.read_bytes()).hexdigest())
     print("Inserted", ingest(raw))
+

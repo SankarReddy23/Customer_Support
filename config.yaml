@@ -1,9 +1,31 @@
 {
   "seed": 42,
   "source": "https://www.consumerfinance.gov/data-research/consumer-complaints/search/api/v1/?format=csv&no_aggs=true&has_narrative=true&date_received_min=2019-01-01&date_received_max=2019-01-14&size=10000",
-  "raw": "data/raw/complaints.csv", "db": "data/tickets.db", "models": "models",
-  "categories": 8, "holdout": 0.2, "features": 4000, "folds": 5,
-  "margin": 0.01, "trees": 50, "boost_stages": 35, "grid": [0.5, 1, 2],
-  "k": [3, 4, 5, 6, 7], "silhouette_sample": 1000,
-  "window": 200, "threshold": 0.10
+  "raw": "data/raw/complaints.csv",
+  "db": "data/tickets.db",
+  "models": "models",
+  "categories": 8,
+  "holdout": 0.2,
+  "features": 4000,
+  "folds": 5,
+  "margin": 0.01,
+  "trees": 50,
+  "boost_stages": 35,
+  "grid": [
+    0.5,
+    1,
+    2
+  ],
+  "k": [
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "silhouette_sample": 1000,
+  "window": 200,
+  "threshold": 0.1,
+  "archive": "https://huggingface.co/datasets/Laveshh-18/customer-complaints/resolve/ad60700d8ff9ec0bc9fe5503aad85d242aecf48a/customer-complaints.csv",
+  "per_class_cap": 450
 }
