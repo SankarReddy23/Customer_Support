@@ -25,6 +25,26 @@ flowchart LR
     P --> E
 ```
 
+## Repository tree
+
+```text
+support-ticket-intelligence/
+├── .github/workflows/ci.yml
+├── data/{raw,processed}/       # local SQLite database lives in data/
+├── notebooks/eda.ipynb
+├── src/
+│   ├── ingestion.py, features.py, baseline.py, train.py
+│   ├── clustering.py, artifacts.py, predict.py, api.py
+│   └── monitor.py, retrain.py, export.py, common.py, postgres.py
+├── models/ACTIVE
+├── models/<version>/{<version>.joblib,metrics.json,model_card.md}
+├── reports/{figures,powerbi}/
+├── reports/{themes.csv,theme_names.json,silhouette.json}
+├── tests/{test_system.py,test_operations.py}
+├── config.yaml, requirements.txt, .flake8
+└── Dockerfile, docker-compose.yml, README.md
+```
+
 ## Reproduce the run
 
 From a fresh checkout with Python 3.13, run the following in PowerShell. The initial SQLite run downloads the pinned archive. Configuration lives in `config.yaml` using JSON-compatible YAML syntax. For repeatable numerical behavior, the validation run limited numerical libraries to one thread.
@@ -63,7 +83,7 @@ curl -s -F 'file=@batch.csv' http://localhost:8000/batch
 
 ### Containers
 
-Run `docker build -t support-ticket-intelligence .`. Set `TICKETS_PASSWORD` in your environment and run `docker compose up --build -d`. Compose starts a persistent PostgreSQL service and the API on localhost port 8000. To initialize the analysis tables in that database, run `docker compose exec api python -m src.ingestion` followed by `docker compose exec api python -m src.clustering`. Run monitor, export, and retrain inside the API container to use its database. Standalone development uses SQLite. The compose mount shares versioned models with the host. The Docker CLI was unavailable on the development host, so container startup and PostgreSQL integration still require verification.
+Run `docker build -t support-ticket-intelligence .`. Set `TICKETS_PASSWORD` in your environment and run `docker compose up --build -d`. Compose starts a persistent PostgreSQL service and the API on localhost port 8000. To initialize the analysis tables in that database, run `docker compose exec api python -m src.ingestion` followed by `docker compose exec api python -m src.clustering`. Run monitor, export, and retrain inside the API container to use its database. Standalone development uses SQLite. The compose mount shares versioned models with the host. A native PostgreSQL 16 smoke test imported 3,205 tickets, loaded the model, served a prediction, and read the monitoring window. The Docker CLI was unavailable on the development host, so the image build and Compose startup remain unverified.
 
 ## Classification results
 
@@ -117,3 +137,7 @@ In Power BI Desktop, choose **Get data → Text/CSV** for each file in `reports/
 ## Limitations
 
 Historical wording overlaps across product taxonomy revisions. The smallest credit-card class has only 11 holdout examples. Public complaint selection and class caps limit generalization to live traffic. A random split measures in-cohort performance and can share near-duplicate wording across partitions. Confidence values have not been calibrated. Monitoring detects changes in predicted mix, which can reflect demand shifts or classification errors. Incident review still requires verified outcomes. Reusing the same holdout for repeated promotions can overfit the promotion decision. The API is configured for local use and would need deployment-specific access control before external exposure.
+
+## Verification
+
+All 13 pytest cases passed and flake8 reported no violations. The saved model returned HTTP 200 for single and batch requests. The category-volume and theme exports each sum to 3,205 tickets. Confidence bins sum to 641 logged predictions. A holdout replay produced divergence 0.00181. In a disposable SQLite database, 200 identical inputs produced divergence 0.69308, triggered retraining and retained the incumbent. The next retraining invocation found no pending flag.

@@ -1,5 +1,6 @@
 """Reusable training partitions and holdout evaluation."""
 import pandas as pd
+from sklearn.base import BaseEstimator
 from sklearn.metrics import classification_report, confusion_matrix, f1_score
 from sklearn.model_selection import train_test_split
 from sklearn.naive_bayes import MultinomialNB
@@ -21,7 +22,7 @@ def partition(rows: pd.DataFrame) -> tuple:
                             random_state=CFG["seed"])
 
 
-def pipeline(estimator=None) -> Pipeline:
+def pipeline(estimator: BaseEstimator | None = None) -> Pipeline:
     """Build a sparse text classifier, defaulting to Naive Bayes."""
     if estimator is None:
         estimator = MultinomialNB()

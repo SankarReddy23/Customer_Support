@@ -54,5 +54,8 @@ if __name__ == "__main__":
         temp.write_bytes(payload)
         clean(pd.read_csv(temp, nrows=2))
         temp.replace(raw)
-    print("SHA256", hashlib.sha256(raw.read_bytes()).hexdigest())
+    digest = hashlib.sha256(raw.read_bytes()).hexdigest()
+    if args.csv is None and digest != CFG["archive_sha256"]:
+        raise ValueError("Archive checksum differs from the pinned training snapshot.")
+    print("SHA256", digest)
     print("Inserted", ingest(raw))

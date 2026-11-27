@@ -1,4 +1,5 @@
 """Compare classifiers on matched folds and tune the strongest challenger."""
+import pandas as pd
 from sklearn.ensemble import GradientBoostingClassifier, RandomForestClassifier
 from sklearn.linear_model import LogisticRegression
 from sklearn.model_selection import GridSearchCV, StratifiedKFold, cross_val_score
@@ -7,7 +8,7 @@ from .baseline import evaluate, partition, pipeline, tickets
 from .common import CFG
 
 
-def compare(train, test) -> tuple:
+def compare(train: pd.DataFrame, test: pd.DataFrame) -> tuple:
     """Select on training CV and evaluate the chosen model on untouched rows."""
     seed = CFG["seed"]
     candidates = {

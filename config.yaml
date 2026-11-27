@@ -27,5 +27,6 @@
   "window": 200,
   "threshold": 0.1,
   "archive": "https://huggingface.co/datasets/Laveshh-18/customer-complaints/resolve/ad60700d8ff9ec0bc9fe5503aad85d242aecf48a/customer-complaints.csv",
-  "per_class_cap": 450
+  "per_class_cap": 450,
+  "archive_sha256": "eab4cb4e6cb3069b39c2a4fb5d4c27346b6c6196b97906f3b6e495f7c25fea3b"
 }
