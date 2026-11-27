@@ -34,7 +34,7 @@ def ingest(path: Path) -> int:
         rows = rows[rows["product"].isin(products)]
         if path.resolve() == (ROOT / CFG["raw"]).resolve():
             rows = pd.concat([group.sample(min(len(group), CFG["per_class_cap"]),
-                                          random_state=CFG["seed"])
+                                           random_state=CFG["seed"])
                               for _, group in rows.groupby("product")])
         cursor = db.executemany("INSERT INTO tickets VALUES (?,?,?,?) ON CONFLICT DO NOTHING",
                                 rows.itertuples(index=False, name=None))
@@ -47,6 +47,7 @@ if __name__ == "__main__":
     args = parser.parse_args()
     raw = args.csv or ROOT / CFG["raw"]
     if not raw.exists() and args.csv is None:
+        raw.parent.mkdir(parents=True, exist_ok=True)
         with urlopen(CFG["archive"], timeout=180) as response:
             payload = response.read()
         temp = raw.with_suffix(".part")

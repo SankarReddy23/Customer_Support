@@ -1,0 +1,510 @@
+month,product,tickets
+2015-03,Debt collection,1
+2015-03,Student loan,1
+2015-04,Debt collection,2
+2015-04,Student loan,5
+2015-05,Debt collection,3
+2015-05,Student loan,1
+2015-06,Debt collection,1
+2015-06,Student loan,7
+2015-07,Debt collection,3
+2015-07,Student loan,1
+2015-08,Debt collection,4
+2015-08,Student loan,4
+2015-09,Debt collection,1
+2015-09,Student loan,5
+2015-10,Debt collection,1
+2015-10,Student loan,1
+2015-11,Debt collection,1
+2015-12,Debt collection,1
+2015-12,Student loan,1
+2016-01,Debt collection,1
+2016-01,Student loan,2
+2016-02,Debt collection,5
+2016-02,Student loan,2
+2016-03,Debt collection,2
+2016-03,Student loan,5
+2016-04,Debt collection,2
+2016-04,Student loan,4
+2016-05,Debt collection,3
+2016-05,Student loan,6
+2016-06,Debt collection,2
+2016-06,Student loan,4
+2016-07,Debt collection,1
+2016-07,Student loan,5
+2016-08,Debt collection,6
+2016-08,Student loan,2
+2016-09,Debt collection,1
+2016-09,Student loan,5
+2016-10,Debt collection,2
+2016-10,Student loan,2
+2016-11,Debt collection,2
+2016-11,Student loan,2
+2016-12,Debt collection,5
+2016-12,Student loan,1
+2017-01,Debt collection,1
+2017-01,Student loan,31
+2017-02,Debt collection,4
+2017-02,Student loan,14
+2017-03,Debt collection,7
+2017-03,Student loan,5
+2017-04,Checking or savings account,1
+2017-04,Debt collection,3
+2017-04,Student loan,10
+2017-04,Vehicle loan or lease,1
+2017-05,Checking or savings account,1
+2017-05,Credit card or prepaid card,2
+2017-05,"Credit reporting, credit repair services, or other personal consumer reports",1
+2017-05,Debt collection,4
+2017-05,Student loan,9
+2017-05,Vehicle loan or lease,2
+2017-06,Checking or savings account,5
+2017-06,Credit card or prepaid card,3
+2017-06,Debt collection,6
+2017-06,Student loan,7
+2017-06,Vehicle loan or lease,6
+2017-07,Checking or savings account,2
+2017-07,Credit card or prepaid card,3
+2017-07,"Credit reporting, credit repair services, or other personal consumer reports",2
+2017-07,Debt collection,2
+2017-07,Student loan,8
+2017-07,Vehicle loan or lease,4
+2017-08,Checking or savings account,1
+2017-08,Credit card or prepaid card,4
+2017-08,Debt collection,3
+2017-08,Student loan,5
+2017-08,Vehicle loan or lease,5
+2017-09,Checking or savings account,2
+2017-09,Credit card or prepaid card,5
+2017-09,"Credit reporting, credit repair services, or other personal consumer reports",6
+2017-09,Debt collection,5
+2017-09,Student loan,12
+2017-09,Vehicle loan or lease,3
+2017-10,Checking or savings account,3
+2017-10,Credit card or prepaid card,2
+2017-10,"Credit reporting, credit repair services, or other personal consumer reports",2
+2017-10,Debt collection,1
+2017-10,Student loan,9
+2017-10,Vehicle loan or lease,6
+2017-11,Checking or savings account,3
+2017-11,Credit card or prepaid card,2
+2017-11,Debt collection,3
+2017-11,Student loan,3
+2017-11,Vehicle loan or lease,6
+2017-12,Checking or savings account,2
+2017-12,Credit card or prepaid card,4
+2017-12,"Credit reporting, credit repair services, or other personal consumer reports",2
+2017-12,Debt collection,4
+2017-12,Student loan,5
+2017-12,Vehicle loan or lease,4
+2018-01,Checking or savings account,4
+2018-01,Credit card or prepaid card,7
+2018-01,"Credit reporting, credit repair services, or other personal consumer reports",2
+2018-01,Debt collection,9
+2018-01,Student loan,9
+2018-01,Vehicle loan or lease,5
+2018-02,Checking or savings account,6
+2018-02,Credit card or prepaid card,5
+2018-02,"Credit reporting, credit repair services, or other personal consumer reports",5
+2018-02,Debt collection,3
+2018-02,Student loan,13
+2018-02,Vehicle loan or lease,8
+2018-03,Checking or savings account,3
+2018-03,Credit card or prepaid card,4
+2018-03,"Credit reporting, credit repair services, or other personal consumer reports",3
+2018-03,Debt collection,4
+2018-03,Student loan,5
+2018-03,Vehicle loan or lease,3
+2018-04,Checking or savings account,6
+2018-04,Credit card or prepaid card,4
+2018-04,"Credit reporting, credit repair services, or other personal consumer reports",3
+2018-04,Student loan,4
+2018-04,Vehicle loan or lease,2
+2018-05,Checking or savings account,5
+2018-05,Credit card or prepaid card,6
+2018-05,Debt collection,5
+2018-05,Student loan,2
+2018-05,Vehicle loan or lease,7
+2018-06,Checking or savings account,2
+2018-06,Credit card or prepaid card,5
+2018-06,"Credit reporting, credit repair services, or other personal consumer reports",3
+2018-06,Debt collection,8
+2018-06,Student loan,6
+2018-06,Vehicle loan or lease,12
+2018-07,Checking or savings account,5
+2018-07,Credit card or prepaid card,6
+2018-07,"Credit reporting, credit repair services, or other personal consumer reports",5
+2018-07,Debt collection,2
+2018-07,Student loan,9
+2018-07,Vehicle loan or lease,3
+2018-08,Checking or savings account,3
+2018-08,Credit card or prepaid card,7
+2018-08,"Credit reporting, credit repair services, or other personal consumer reports",1
+2018-08,Student loan,9
+2018-08,Vehicle loan or lease,8
+2018-09,Checking or savings account,3
+2018-09,Credit card or prepaid card,5
+2018-09,Debt collection,6
+2018-09,Student loan,5
+2018-09,Vehicle loan or lease,5
+2018-10,Checking or savings account,5
+2018-10,Credit card or prepaid card,5
+2018-10,Debt collection,7
+2018-10,Student loan,2
+2018-10,Vehicle loan or lease,3
+2018-11,Checking or savings account,5
+2018-11,Credit card or prepaid card,5
+2018-11,"Credit reporting, credit repair services, or other personal consumer reports",2
+2018-11,Debt collection,6
+2018-11,Student loan,6
+2018-11,Vehicle loan or lease,4
+2018-12,Checking or savings account,2
+2018-12,Credit card or prepaid card,4
+2018-12,"Credit reporting, credit repair services, or other personal consumer reports",3
+2018-12,Debt collection,8
+2018-12,Student loan,4
+2018-12,Vehicle loan or lease,8
+2019-01,Checking or savings account,3
+2019-01,Credit card or prepaid card,2
+2019-01,"Credit reporting, credit repair services, or other personal consumer reports",3
+2019-01,Debt collection,5
+2019-01,Student loan,5
+2019-01,Vehicle loan or lease,2
+2019-02,Checking or savings account,4
+2019-02,Credit card or prepaid card,5
+2019-02,"Credit reporting, credit repair services, or other personal consumer reports",1
+2019-02,Debt collection,2
+2019-02,Student loan,6
+2019-02,Vehicle loan or lease,5
+2019-03,Checking or savings account,2
+2019-03,Credit card or prepaid card,7
+2019-03,"Credit reporting, credit repair services, or other personal consumer reports",3
+2019-03,Debt collection,2
+2019-03,Student loan,3
+2019-03,Vehicle loan or lease,5
+2019-04,Checking or savings account,6
+2019-04,Credit card or prepaid card,3
+2019-04,"Credit reporting, credit repair services, or other personal consumer reports",4
+2019-04,Debt collection,4
+2019-04,Student loan,9
+2019-04,Vehicle loan or lease,3
+2019-05,Checking or savings account,5
+2019-05,Credit card or prepaid card,3
+2019-05,"Credit reporting, credit repair services, or other personal consumer reports",3
+2019-05,Debt collection,2
+2019-05,Student loan,3
+2019-05,Vehicle loan or lease,3
+2019-06,Checking or savings account,7
+2019-06,Credit card or prepaid card,3
+2019-06,"Credit reporting, credit repair services, or other personal consumer reports",6
+2019-06,Debt collection,4
+2019-06,Student loan,2
+2019-06,Vehicle loan or lease,3
+2019-07,Checking or savings account,1
+2019-07,Credit card or prepaid card,2
+2019-07,"Credit reporting, credit repair services, or other personal consumer reports",4
+2019-07,Debt collection,7
+2019-07,Student loan,3
+2019-07,Vehicle loan or lease,7
+2019-08,Checking or savings account,3
+2019-08,Credit card or prepaid card,3
+2019-08,"Credit reporting, credit repair services, or other personal consumer reports",4
+2019-08,Debt collection,2
+2019-08,Student loan,9
+2019-08,Vehicle loan or lease,7
+2019-09,Checking or savings account,5
+2019-09,Credit card or prepaid card,5
+2019-09,"Credit reporting, credit repair services, or other personal consumer reports",1
+2019-09,Debt collection,8
+2019-09,Student loan,3
+2019-09,Vehicle loan or lease,6
+2019-10,Checking or savings account,4
+2019-10,Credit card or prepaid card,5
+2019-10,Debt collection,2
+2019-10,Student loan,5
+2019-10,Vehicle loan or lease,6
+2019-11,Checking or savings account,1
+2019-11,Credit card or prepaid card,3
+2019-11,"Credit reporting, credit repair services, or other personal consumer reports",5
+2019-11,Debt collection,3
+2019-11,Student loan,4
+2019-11,Vehicle loan or lease,3
+2019-12,Checking or savings account,3
+2019-12,Credit card or prepaid card,5
+2019-12,"Credit reporting, credit repair services, or other personal consumer reports",2
+2019-12,Debt collection,5
+2019-12,Student loan,4
+2019-12,Vehicle loan or lease,5
+2020-01,Checking or savings account,1
+2020-01,Credit card or prepaid card,8
+2020-01,"Credit reporting, credit repair services, or other personal consumer reports",2
+2020-01,Debt collection,10
+2020-01,Student loan,2
+2020-01,Vehicle loan or lease,3
+2020-02,Checking or savings account,3
+2020-02,Credit card or prepaid card,4
+2020-02,Student loan,2
+2020-02,Vehicle loan or lease,3
+2020-03,Checking or savings account,1
+2020-03,Credit card or prepaid card,3
+2020-03,"Credit reporting, credit repair services, or other personal consumer reports",2
+2020-03,Debt collection,4
+2020-03,Student loan,1
+2020-03,Vehicle loan or lease,3
+2020-04,Checking or savings account,8
+2020-04,Credit card or prepaid card,8
+2020-04,"Credit reporting, credit repair services, or other personal consumer reports",2
+2020-04,Debt collection,3
+2020-04,Student loan,2
+2020-04,Vehicle loan or lease,6
+2020-05,Checking or savings account,6
+2020-05,Credit card or prepaid card,9
+2020-05,"Credit reporting, credit repair services, or other personal consumer reports",4
+2020-05,Debt collection,4
+2020-05,Student loan,3
+2020-05,Vehicle loan or lease,6
+2020-06,Checking or savings account,4
+2020-06,Credit card or prepaid card,7
+2020-06,"Credit reporting, credit repair services, or other personal consumer reports",4
+2020-06,Debt collection,5
+2020-06,Student loan,5
+2020-06,Vehicle loan or lease,6
+2020-07,Checking or savings account,7
+2020-07,Credit card or prepaid card,8
+2020-07,"Credit reporting, credit repair services, or other personal consumer reports",4
+2020-07,Student loan,1
+2020-07,Vehicle loan or lease,9
+2020-08,Checking or savings account,3
+2020-08,Credit card or prepaid card,6
+2020-08,"Credit reporting, credit repair services, or other personal consumer reports",4
+2020-08,Debt collection,4
+2020-08,Vehicle loan or lease,7
+2020-09,Checking or savings account,1
+2020-09,Credit card or prepaid card,6
+2020-09,"Credit reporting, credit repair services, or other personal consumer reports",7
+2020-09,Debt collection,2
+2020-09,Student loan,1
+2020-09,Vehicle loan or lease,8
+2020-10,Checking or savings account,18
+2020-10,Credit card or prepaid card,8
+2020-10,"Credit reporting, credit repair services, or other personal consumer reports",8
+2020-10,Debt collection,7
+2020-10,Student loan,3
+2020-10,Vehicle loan or lease,6
+2020-11,Checking or savings account,4
+2020-11,Credit card or prepaid card,5
+2020-11,"Credit reporting, credit repair services, or other personal consumer reports",5
+2020-11,Debt collection,6
+2020-11,Student loan,3
+2020-11,Vehicle loan or lease,5
+2020-12,Checking or savings account,3
+2020-12,Credit card or prepaid card,10
+2020-12,"Credit reporting, credit repair services, or other personal consumer reports",2
+2020-12,Debt collection,5
+2020-12,Student loan,3
+2020-12,Vehicle loan or lease,6
+2021-01,Checking or savings account,9
+2021-01,Credit card or prepaid card,8
+2021-01,"Credit reporting, credit repair services, or other personal consumer reports",4
+2021-01,Debt collection,6
+2021-01,Student loan,2
+2021-01,Vehicle loan or lease,6
+2021-02,Checking or savings account,7
+2021-02,Credit card or prepaid card,8
+2021-02,"Credit reporting, credit repair services, or other personal consumer reports",4
+2021-02,Debt collection,10
+2021-02,Student loan,5
+2021-02,Vehicle loan or lease,4
+2021-03,Checking or savings account,11
+2021-03,Credit card or prepaid card,4
+2021-03,"Credit reporting, credit repair services, or other personal consumer reports",7
+2021-03,Debt collection,9
+2021-03,Student loan,2
+2021-03,Vehicle loan or lease,13
+2021-04,Checking or savings account,8
+2021-04,Credit card or prepaid card,5
+2021-04,"Credit reporting, credit repair services, or other personal consumer reports",4
+2021-04,Debt collection,2
+2021-04,Student loan,1
+2021-04,Vehicle loan or lease,3
+2021-05,Checking or savings account,7
+2021-05,Credit card or prepaid card,8
+2021-05,"Credit reporting, credit repair services, or other personal consumer reports",7
+2021-05,Debt collection,5
+2021-05,Student loan,1
+2021-05,Vehicle loan or lease,10
+2021-06,Checking or savings account,6
+2021-06,Credit card or prepaid card,6
+2021-06,"Credit reporting, credit repair services, or other personal consumer reports",3
+2021-06,Debt collection,7
+2021-06,Student loan,2
+2021-06,Vehicle loan or lease,5
+2021-07,Checking or savings account,5
+2021-07,Credit card or prepaid card,7
+2021-07,"Credit reporting, credit repair services, or other personal consumer reports",7
+2021-07,Debt collection,5
+2021-07,Student loan,2
+2021-07,Vehicle loan or lease,6
+2021-08,Checking or savings account,4
+2021-08,Credit card or prepaid card,3
+2021-08,"Credit reporting, credit repair services, or other personal consumer reports",3
+2021-08,Debt collection,10
+2021-08,Student loan,4
+2021-08,Vehicle loan or lease,4
+2021-09,Checking or savings account,4
+2021-09,Credit card or prepaid card,3
+2021-09,"Credit reporting, credit repair services, or other personal consumer reports",3
+2021-09,Debt collection,3
+2021-09,Student loan,5
+2021-09,Vehicle loan or lease,6
+2021-10,Checking or savings account,4
+2021-10,Credit card or prepaid card,6
+2021-10,"Credit reporting, credit repair services, or other personal consumer reports",8
+2021-10,Debt collection,5
+2021-10,Student loan,4
+2021-10,Vehicle loan or lease,5
+2021-11,Checking or savings account,7
+2021-11,Credit card or prepaid card,5
+2021-11,"Credit reporting, credit repair services, or other personal consumer reports",12
+2021-11,Debt collection,8
+2021-11,Student loan,3
+2021-11,Vehicle loan or lease,9
+2021-12,Checking or savings account,6
+2021-12,Credit card or prepaid card,5
+2021-12,"Credit reporting, credit repair services, or other personal consumer reports",6
+2021-12,Debt collection,6
+2021-12,Student loan,1
+2021-12,Vehicle loan or lease,4
+2022-01,Checking or savings account,7
+2022-01,Credit card or prepaid card,5
+2022-01,"Credit reporting, credit repair services, or other personal consumer reports",7
+2022-01,Debt collection,6
+2022-01,Student loan,5
+2022-01,Vehicle loan or lease,7
+2022-02,Checking or savings account,5
+2022-02,Credit card or prepaid card,8
+2022-02,"Credit reporting, credit repair services, or other personal consumer reports",9
+2022-02,Debt collection,2
+2022-02,Student loan,2
+2022-02,Vehicle loan or lease,3
+2022-03,Checking or savings account,4
+2022-03,Credit card or prepaid card,6
+2022-03,"Credit reporting, credit repair services, or other personal consumer reports",9
+2022-03,Debt collection,8
+2022-03,Student loan,4
+2022-03,Vehicle loan or lease,7
+2022-04,Checking or savings account,10
+2022-04,Credit card or prepaid card,7
+2022-04,"Credit reporting, credit repair services, or other personal consumer reports",11
+2022-04,Debt collection,10
+2022-04,Student loan,2
+2022-04,Vehicle loan or lease,7
+2022-05,Checking or savings account,6
+2022-05,Credit card or prepaid card,4
+2022-05,"Credit reporting, credit repair services, or other personal consumer reports",7
+2022-05,Debt collection,2
+2022-05,Student loan,2
+2022-05,Vehicle loan or lease,4
+2022-06,Checking or savings account,8
+2022-06,Credit card or prepaid card,6
+2022-06,"Credit reporting, credit repair services, or other personal consumer reports",6
+2022-06,Debt collection,5
+2022-06,Student loan,1
+2022-06,Vehicle loan or lease,6
+2022-07,Checking or savings account,6
+2022-07,Credit card or prepaid card,4
+2022-07,"Credit reporting, credit repair services, or other personal consumer reports",16
+2022-07,Debt collection,5
+2022-07,Student loan,3
+2022-07,Vehicle loan or lease,5
+2022-08,Checking or savings account,8
+2022-08,Credit card or prepaid card,10
+2022-08,"Credit reporting, credit repair services, or other personal consumer reports",13
+2022-08,Debt collection,5
+2022-08,Student loan,2
+2022-08,Vehicle loan or lease,6
+2022-09,Checking or savings account,9
+2022-09,Credit card or prepaid card,6
+2022-09,"Credit reporting, credit repair services, or other personal consumer reports",7
+2022-09,Debt collection,5
+2022-09,Student loan,6
+2022-09,Vehicle loan or lease,7
+2022-10,Checking or savings account,13
+2022-10,Credit card or prepaid card,4
+2022-10,"Credit reporting, credit repair services, or other personal consumer reports",10
+2022-10,Debt collection,11
+2022-10,Student loan,14
+2022-10,Vehicle loan or lease,7
+2022-11,Checking or savings account,9
+2022-11,Credit card or prepaid card,15
+2022-11,"Credit reporting, credit repair services, or other personal consumer reports",13
+2022-11,Debt collection,7
+2022-11,Student loan,5
+2022-11,Vehicle loan or lease,11
+2022-12,Checking or savings account,4
+2022-12,Credit card or prepaid card,9
+2022-12,"Credit reporting, credit repair services, or other personal consumer reports",15
+2022-12,Debt collection,3
+2022-12,Student loan,3
+2022-12,Vehicle loan or lease,5
+2023-01,Checking or savings account,19
+2023-01,Credit card or prepaid card,13
+2023-01,"Credit reporting, credit repair services, or other personal consumer reports",17
+2023-01,Debt collection,6
+2023-01,Student loan,5
+2023-01,Vehicle loan or lease,11
+2023-02,Checking or savings account,16
+2023-02,Credit card or prepaid card,10
+2023-02,"Credit reporting, credit repair services, or other personal consumer reports",10
+2023-02,Debt collection,1
+2023-02,Student loan,4
+2023-02,Vehicle loan or lease,6
+2023-03,Checking or savings account,11
+2023-03,Credit card or prepaid card,10
+2023-03,"Credit reporting, credit repair services, or other personal consumer reports",22
+2023-03,Debt collection,5
+2023-03,Student loan,2
+2023-03,Vehicle loan or lease,9
+2023-04,Checking or savings account,5
+2023-04,Credit card or prepaid card,5
+2023-04,"Credit reporting, credit repair services, or other personal consumer reports",20
+2023-04,Debt collection,9
+2023-04,Student loan,2
+2023-04,Vehicle loan or lease,10
+2023-05,Checking or savings account,12
+2023-05,Credit card or prepaid card,9
+2023-05,"Credit reporting, credit repair services, or other personal consumer reports",22
+2023-05,Debt collection,10
+2023-05,Student loan,2
+2023-05,Vehicle loan or lease,10
+2023-06,Checking or savings account,13
+2023-06,Credit card or prepaid card,16
+2023-06,"Credit reporting, credit repair services, or other personal consumer reports",20
+2023-06,Debt collection,9
+2023-06,Student loan,3
+2023-06,Vehicle loan or lease,5
+2023-07,Checking or savings account,11
+2023-07,Credit card or prepaid card,9
+2023-07,"Credit reporting, credit repair services, or other personal consumer reports",15
+2023-07,Debt collection,5
+2023-07,Student loan,5
+2023-07,Vehicle loan or lease,9
+2023-08,Checking or savings account,15
+2023-08,Credit card,20
+2023-08,Credit card or prepaid card,10
+2023-08,Credit reporting or other personal consumer reports,133
+2023-08,"Credit reporting, credit repair services, or other personal consumer reports",13
+2023-08,Debt collection,7
+2023-08,Student loan,4
+2023-08,Vehicle loan or lease,7
+2023-09,Checking or savings account,6
+2023-09,Credit card,20
+2023-09,Credit reporting or other personal consumer reports,278
+2023-09,Debt collection,4
+2023-09,Student loan,2
+2023-09,Vehicle loan or lease,2
+2023-10,Checking or savings account,3
+2023-10,Credit card,15
+2023-10,Credit reporting or other personal consumer reports,39
+2023-10,Debt collection,2
+2023-10,Vehicle loan or lease,3
