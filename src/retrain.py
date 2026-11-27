@@ -1,4 +1,6 @@
 """Process outstanding drift decisions using verified labels and a fixed holdout."""
+import os
+
 from .artifacts import active, publish
 from .baseline import evaluate, tickets
 from .common import database
@@ -8,7 +10,10 @@ from .train import compare
 def retrain() -> str:
     """Promote only a strict improvement over the incumbent on identical tickets."""
     with database() as db:
-        db.execute("BEGIN IMMEDIATE")
+        if os.getenv("PGHOST"):
+            db.execute("SELECT pg_advisory_xact_lock(821092)")
+        else:
+            db.execute("BEGIN IMMEDIATE")
         incumbent, meta = active()
         pending = db.execute("SELECT max(id) FROM drift WHERE version=? AND flagged=1 "
                              "AND handled=0", (meta["version"],)).fetchone()[0]

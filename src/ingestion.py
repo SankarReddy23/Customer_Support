@@ -32,13 +32,13 @@ def ingest(path: Path) -> int:
         if not products:
             products = rows["product"].value_counts().head(CFG["categories"]).index
         rows = rows[rows["product"].isin(products)]
-        if not db.execute("SELECT 1 FROM tickets LIMIT 1").fetchone():
+        if path.resolve() == (ROOT / CFG["raw"]).resolve():
             rows = pd.concat([group.sample(min(len(group), CFG["per_class_cap"]),
                                           random_state=CFG["seed"])
                               for _, group in rows.groupby("product")])
-        db.executemany("INSERT OR IGNORE INTO tickets VALUES (?,?,?,?)",
-                       rows.itertuples(index=False, name=None))
-        return db.total_changes
+        cursor = db.executemany("INSERT INTO tickets VALUES (?,?,?,?) ON CONFLICT DO NOTHING",
+                                rows.itertuples(index=False, name=None))
+        return cursor.rowcount
 
 
 if __name__ == "__main__":
@@ -55,4 +55,3 @@ if __name__ == "__main__":
         temp.replace(raw)
     print("SHA256", hashlib.sha256(raw.read_bytes()).hexdigest())
     print("Inserted", ingest(raw))
-
